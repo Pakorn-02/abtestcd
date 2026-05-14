@@ -1,0 +1,13 @@
+{
+  "api_key": "",
+  "threads": 40,
+  "api_base": "https://natrons.pro",
+  "task_type": "funcaptcha",
+  "task_mode": "joingame",
+  "poll_interval_ms": 2000,
+  "task_timeout_ms": 400000,
+  "place_id": 142823291,
+  "cookie_file": "input/cookies.txt",
+  "success_file": "output/success.txt",
+  "failed_file": "output/failed.txt"
+}

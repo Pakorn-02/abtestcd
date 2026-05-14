@@ -1,0 +1,1 @@
+[02:09:42] (❌) ABORT — api_key empty in config.json
